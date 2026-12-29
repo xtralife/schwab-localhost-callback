@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <title>Localhost callback, port 5000</title>
+  <script>
+    // The host and port are fixed here, so an answer can only go to the user's own computer.
+    if (location.search) location.replace("http://127.0.0.1:5000/" + location.search);
+  </script>
+  <style>body { font: 1rem/1.5 system-ui, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem }</style>
+</head>
+<body>
+  <h1>Localhost callback, port 5000</h1>
+  <noscript><p><strong>This page needs JavaScript to send you back to your app.</strong></p></noscript>
+  <p>Apps that use the Schwab Trader API can register this page as their callback URL. After you sign in, it
+    sends your browser on to the app on your computer, at <code>http://127.0.0.1:5000/</code>.</p>
+  <p>Not affiliated with Charles Schwab.
+    <a href="https://github.com/xtralife/schwab-localhost-callback">How it works</a></p>
+</body>
+</html>
